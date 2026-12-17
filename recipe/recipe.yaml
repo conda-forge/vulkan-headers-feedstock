@@ -5,7 +5,7 @@ schema_version: 1
 
 context:
   name: libvulkan-headers
-  version: "1.4.363.0"
+  version: "1.4.370.0"
 
 package:
   name: ${{ name }}
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://github.com/KhronosGroup/Vulkan-Headers/archive/refs/tags/vulkan-sdk-${{ version }}.tar.gz
-  sha256: 4a078be12bef21cfebc09d878b77a63cff9d68f899254a0b00d0e37ef73e7f7e
+  sha256: e5c30210ffe513138552c12f5e3cc98224c9982df6ed93a4b7c76e7a8524ac1e
 
 build:
   number: 0
